@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Book a climbing trip - Morocco Peaks</title>
+    <link rel="stylesheet" href="css/main.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="logo">morocco summits</div>
+
+        <input type="checkbox" id="nav-toggle" class="nav-toggle">
+        <label for="nav-toggle" class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+
+        </label>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="index.html#trips">Trips</a></li>
+            <li><a href="booking.html">reservation</a></li>
+            <li><a href="about.html">about</a></li>
+        </ul>
+    </nav>
+
+    <!-- Booking Hero -->
+    <section class="booking-hero">
+        <div class="booking-container">
+            <h1>Book your place on the next trip</h1>
+            <p>Fill in the details and our team will contact you within 24 hours.</p>
+        </div>
+    </section>
+
+    <!-- Booking Form -->
+    <section class="booking-form-section">
+        <div class="booking-form">
+            <form action="#" method="POST">
+
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label> full name *</label>
+                        <input type="text" required placeholder="enter full name">
+                    </div>
+
+                    <div class="form-group">
+                        <label>Mobile number (WhatsApp) *</label>
+                        <input type="tel" required placeholder="212+606859346">
+                    </div>
+
+                    <div class="form-group">
+                        <label>e-mail *</label>
+                        <input type="email" required placeholder="ahmed@example.com">
+                    </div>
+
+                    <div class="form-group">
+                        <label>Nationality</label>
+                        <input type="text" placeholder="Moroccan">
+                    </div>
+
+                    <div class="form-group">
+                        <label>Choose the flight *</label>
+                        <select required>
+                            <option value="" disabled selected>Choose your trip</option>
+                            <option>Mount Tidghine – May 2026</option>
+                            <option>Mount Tissouka – August 2026</option>
+                            <option>Mount Toubkal january 2026</option>
+                            <option>Mount Moussa 2026</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Number of people *</label>
+                        <input type="number" min="1" max="8" value="1" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Date of birth (for insurance purposes)</label>
+                        <input type="date">
+                    </div>
+
+                    <div class="form-group">
+                        <label>Do you have any previous experience in climbing?</label>
+                        <div class="radio-group">
+                            <label><input type="radio" name="experience" value="yes"> yes</label>
+                            <label><input type="radio" name="experience" value="no" checked> no</label>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="form-group full-width">
+                    <label>Additional message (optional)</label>
+                    <textarea rows="5"
+                        placeholder="Do you have any medical conditions? Or any special requests?"></textarea>
+                </div>
+
+                <button type="submit" class="btn-submit">
+                    Submit a reservation request </button>
+
+                <p class="note">You will be contacted within 24 hours to confirm your booking and send you the invoice.
+                </p>
+            </form>
+        </div>
+    </section>
+
+</body>
+
+</html>
